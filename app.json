@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Consumable Tracker",
+    "slug": "consumable-tracker-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.example.consumabletracker"
+    }
+  }
+}
