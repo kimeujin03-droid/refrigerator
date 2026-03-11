@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Consumable Tracker (Expo + React Native + TypeScript)
 
 간단한 소모품 사용 기록 앱 MVP입니다.
@@ -10,25 +11,13 @@
 
 ## 기술 스택
 - Expo
-- React Native
 - TypeScript
 - Zustand
 - react-native-mmkv
 - React Navigation
 - date-fns
-
-## 실행
-```bash
-npm install
 npm run start
 ```
-
-안드로이드 연결 시:
-```bash
-npm run android
-```
-
-## 구조
 ```text
 App.tsx
 src/
@@ -43,3 +32,6 @@ src/
 - MMKV 영속 저장을 사용합니다.
 - 알림/위젯/차트는 아직 넣지 않은 MVP 범위입니다.
 - 기본 예시 품목 3개가 들어 있습니다.
+=======
+# refrigerator
+>>>>>>> 2ad6ed7ebb04c662e975ed09a51c7955711e2db8
